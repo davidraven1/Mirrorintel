@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mirror Intelligence Hub</title>
+
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg,#f5f7fa,#c3cfe2);
+    padding:20px;
+    color:#111;
+}
+
+.container { max-width:1400px; margin:auto; }
+
+.motto {
+    text-align:center;
+    font-size:40px;
+    font-weight:900;
+    margin-bottom:25px;
+    text-transform:uppercase;
+}
+.motto span { color:#dc143c; font-style:italic; }
+
+.header {
+    background:linear-gradient(135deg,#dc143c,#8b0000);
+    color:#fff;
+    padding:25px;
+    border-radius:12px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.section {
+    background:#fff;
+    border-radius:12px;
+    padding:22px;
+    box-shadow:0 4px 16px rgba(0,0,0,0.08);
+    margin-bottom:22px;
+}
+
+.section-header {
+    font-size:14px;
+    font-weight:800;
+    margin-bottom:16px;
+    padding:10px 14px;
+    border-radius:8px;
+    color:#fff;
+}
+
+.blue { background:#2196F3; }
+.red { background:#dc143c; }
+.green { background:#4CAF50; }
+.dark { background:#111827; }
+.purple { background:#667eea; }
+
+.grid-3 {
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:20px;
+}
+
+.story {
+    padding-bottom:12px;
+    margin-bottom:12px;
+    border-bottom:1px solid #eee;
+}
+.story:last-child { border:none; }
+
+.story-title { font-weight:700; font-size:14px; }
+.meta { font-size:12px; color:#555; margin-top:4px; }
+.action {
+    display:inline-block;
+    background:#fff3cd;
+    color:#856404;
+    padding:4px 8px;
+    border-radius:4px;
+    font-size:11px;
+    font-weight:700;
+    margin-top:6px;
+}
+
+/* DESK GRID */
+.desk-grid {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:16px;
+}
+
+.desk-card {
+    background:#fff;
+    padding:14px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.06);
+}
+
+.desk-label {
+    font-weight:900;
+    font-size:12px;
+    margin-bottom:6px;
+}
+
+.news { color:#d32f2f; }
+.showbiz { color:#e91e63; }
+.feats { color:#ff9800; }
+.sport { color:#388e3c; }
+
+/* AUTHORS */
+.author-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.author-row {
+    display:flex;
+    justify-content:space-between;
+    padding:10px 0;
+    border-bottom:1px solid #eee;
+}
+.author-row:last-child { border:none; }
+
+.author-name { font-weight:700; font-size:13px; }
+.author-metric { font-weight:800; color:#dc143c; font-size:12px; }
+
+/* ZOMBIES */
+.zombie { text-decoration:line-through; opacity:0.65; }
+
+@media(max-width:1024px){
+    .grid-3,.desk-grid,.author-grid { grid-template-columns:1fr; }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<div class="motto">
+DATA TELLS US <span>WHAT</span>, TALENT TELLS US <span>HOW</span>
+</div>
+
+<div class="header">
+<h1>🎯 Mirror Intelligence Hub — Daily Demand Brief</h1>
+<div id="time"></div>
+</div>
+
+<!-- TOP ROW -->
+<div class="grid-3">
+
+<div class="section">
+<div class="section-header blue">High Mirror Performers</div>
+<div class="story">
+<div class="story-title">Royal Family update</div>
+<div class="meta">250k PV • Facebook</div>
+<div class="action">Update / follow-up</div>
+</div>
+<div class="story">
+<div class="story-title">Cost of living hack</div>
+<div class="meta">180k PV • Search</div>
+<div class="action">Expand angles</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-header red">Competitor Breakouts</div>
+<div class="story">
+<div class="story-title">Mail: Political scandal</div>
+<div class="action">Rip & twist</div>
+</div>
+<div class="story">
+<div class="story-title">Sun: Reality TV row</div>
+<div class="action">Better headline</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-header green">Reach PLC Breakouts</div>
+<div class="story">
+<div class="story-title">MEN: Heatwave photos</div>
+<div class="action">Nationalise</div>
+</div>
+<div class="story">
+<div class="story-title">Echo: £1 supermarket hack</div>
+<div class="action">UK-wide explainer</div>
+</div>
+</div>
+
+</div>
+
+<!-- DESKS -->
+<div class="section">
+<div class="section-header dark">Desk-by-Desk Performance</div>
+<div class="desk-grid">
+<div class="desk-card"><div class="desk-label news">NEWS</div>Heatwave explainer dominates search</div>
+<div class="desk-card"><div class="desk-label showbiz">SHOWBIZ</div>I’m A Celeb clips spike at night</div>
+<div class="desk-card"><div class="desk-label feats">FEATURES</div>Money swaps high dwell</div>
+<div class="desk-card"><div class="desk-label sport">SPORT</div>Transfer blog driving PVs</div>
+</div>
+</div>
+
+<!-- AUTHORS -->
+<div class="section">
+<div class="section-header purple">Top Authors (Last 24h)</div>
+<div class="author-grid">
+
+<div>
+<div class="author-row">
+<div class="author-name">Author A (News)</div>
+<div class="author-metric">620k PV</div>
+</div>
+<div class="author-row">
+<div class="author-name">Author B (Showbiz)</div>
+<div class="author-metric">410k PV</div>
+</div>
+</div>
+
+<div>
+<div class="author-row">
+<div class="author-name">Author C (Features)</div>
+<div class="author-metric">2:10 dwell</div>
+</div>
+<div class="author-row">
+<div class="author-name">Author D (Sport)</div>
+<div class="author-metric">Best CTR</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ZOMBIES -->
+<div class="section">
+<div class="section-header red">💀 Yesterday’s Zombies (By Desk)</div>
+
+<div class="desk-grid">
+<div class="desk-card">
+<div class="desk-label news">NEWS</div>
+<div class="zombie">Council meeting parking story</div>
+</div>
+
+<div class="desk-card">
+<div class="desk-label showbiz">SHOWBIZ</div>
+<div class="zombie">Celebrity outfit gallery</div>
+</div>
+
+<div class="desk-card">
+<div class="desk-label feats">FEATURES</div>
+<div class="zombie">Low-value lifestyle Q&A</div>
+</div>
+
+<div class="desk-card">
+<div class="desk-label sport">SPORT</div>
+<div class="zombie">Generic match preview</div>
+</div>
+</div>
+</div>
+
+</div>
+
+<script>
+function updateTime(){
+const d=new Date();
+document.getElementById("time").innerText=
+d.getHours().toString().padStart(2,"0")+":"+
+d.getMinutes().toString().padStart(2,"0");
+}
+updateTime(); setInterval(updateTime,60000);
+</script>
+
+</body>
+</html>
